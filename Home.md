@@ -168,6 +168,7 @@ Karena Firebase sudah didesain untuk digunakan pada aplikasi mobile dan juga pen
 
 # 4. _Technical Design_
 ## 4. 1. _Class Diagram_
+
 ## 4. 2. _Activity Diagram_
 
 # 5. _Administrative Data_
