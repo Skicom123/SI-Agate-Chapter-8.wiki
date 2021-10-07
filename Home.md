@@ -168,8 +168,9 @@ Karena Firebase sudah didesain untuk digunakan pada aplikasi mobile dan juga pen
 
 # 4. _Technical Design_
 ## 4. 1. _Class Diagram_
-
+![UML](https://github.com/Skicom123/SI-Agate-Chapter-8/blob/Step-1/wikiImage/Untitled%20Diagram.png)
 ## 4. 2. _Activity Diagram_
+![](https://github.com/Skicom123/SI-Agate-Chapter-8/blob/Step-1/wikiImage/ACT%20Diagram.png)
 
 # 5. _Administrative Data_
 ## 5. 1. _Firebase_
